@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода в Нижегородской области</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="sunny-bg"> <!-- Класс фона будет меняться через JS -->
+
+    <div class="container">
+        <!-- Выбор города -->
+        <div class="search-box">
+            <select id="citySelect">
+                <option value="Nizhny Novgorod">Нижний Новгород</option>
+                <option value="Dzerzhinsk">Дзержинск</option>
+                <option value="Arzamas">Арзамас</option>
+                <option value="Sarov">Саров</option>
+                <option value="Kstovo">Кстово</option>
+                <option value="Bor">Бор</option>
+                <option value="Pavlovo">Павлово</option>
+                <option value="Vyksa">Выкса</option>
+            </select>
+        </div>
+
+        <!-- Основная карточка (Слева иконка, справа данные) -->
+        <div class="weather-card">
+            <div class="main-display">
+                <div class="left-side">
+                    <img src="" id="weatherIcon" alt="Погода">
+                </div>
+                <div class="right-side">
+                    <h1 id="city">--</h1>
+                    <p id="date">--</p>
+                    <div class="temp-container">
+                        <span id="temp">--</span><span class="unit">°C</span>
+                    </div>
+                    <p id="description">--</p>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="col">
+                    <p class="label">Влажность</p>
+                    <p id="humidity">--</p>
+                </div>
+                <div class="col">
+                    <p class="label">Ветер</p>
+                    <p id="wind">--</p>
+                </div>
+                <div class="col">
+                    <p class="label">Давление</p>
+                    <p id="pressure">--</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Прогноз -->
+        <div class="forecast-section">
+            <h3>Прогноз на 5 дней</h3>
+            <div class="forecast-container" id="forecast">
+                <!-- Сюда JS добавит данные -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
